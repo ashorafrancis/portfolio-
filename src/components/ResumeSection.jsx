@@ -3,12 +3,12 @@ import { FileText, Eye, Download, ShieldCheck, CheckCircle2 } from 'lucide-react
 import './ResumeSection.css';
 
 export default function ResumeSection() {
-  const resumeUrl = '/Ashora_Francis_New_Resume.pdf';
+  const resumeUrl = '/Ashora_Francis_Resume.pdf';
 
   return (
     <section id="resume" className="section-padding resume-section">
       <div className="container">
-        
+
         <div className="resume-cockpit-card">
           {/* Tech Corner Notches */}
           <div className="hud-corner hud-corner-tl"></div>
@@ -17,7 +17,7 @@ export default function ResumeSection() {
           <div className="hud-corner hud-corner-br"></div>
 
           <div className="resume-content-grid">
-            
+
             {/* Left Content */}
             <div className="resume-info-col">
               <div className="section-badge">
@@ -66,7 +66,7 @@ export default function ResumeSection() {
 
                 <a
                   href={resumeUrl}
-                  download="Ashora_Francis_New_Resume.pdf"
+                  download="Ashora_Francis_Resume.pdf"
                   className="btn btn-hero-secondary"
                 >
                   <Download size={16} />
@@ -78,7 +78,7 @@ export default function ResumeSection() {
             {/* Right Preview Sheet */}
             <div className="resume-preview-col">
               <div className="resume-doc-sheet">
-                
+
                 <div className="sheet-header">
                   <div className="sheet-top-row">
                     <span className="sheet-badge-verified">OFFICIAL CV RECORD</span>

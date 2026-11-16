@@ -56,7 +56,7 @@ export default function Navbar() {
   return (
     <header className={`navbar-header ${isScrolled ? 'navbar-scrolled' : ''}`}>
       <div className="container navbar-container">
-        
+
         {/* Brand Logo with Glowing Red Accent */}
         <a href="#home" className="navbar-brand" onClick={(e) => { e.preventDefault(); handleNavClick('home'); }}>
           <div className="brand-icon-box">
@@ -99,7 +99,7 @@ export default function Navbar() {
           </button>
 
           <a
-            href="/Ashora_Francis_New_Resume.pdf"
+            href="/Ashora_Francis_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="navbar-resume-btn"
@@ -149,7 +149,7 @@ export default function Navbar() {
 
           <div className="mobile-drawer-footer">
             <a
-              href="/Ashora_Francis_New_Resume.pdf"
+              href="/Ashora_Francis_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary mobile-resume-full"
