@@ -36,7 +36,7 @@ export default function ResumeSection() {
               <div className="resume-highlights-grid">
                 <div className="resume-point">
                   <CheckCircle2 size={16} className="text-red" />
-                  <span>BCA Degree Program • 8.36 CGPA</span>
+                  <span>BCA Degree Program • 7.87 CGPA</span>
                 </div>
                 <div className="resume-point">
                   <CheckCircle2 size={16} className="text-red" />
@@ -92,7 +92,7 @@ export default function ResumeSection() {
                 <div className="sheet-section">
                   <div className="sheet-sec-title">EDUCATION</div>
                   <div className="sheet-line">Bachelor of Computer Applications (BCA) - Expected 2027</div>
-                  <div className="sheet-subline">De Paul Institute of Science & Technology (MG University) — CGPA: 8.36</div>
+                  <div className="sheet-subline">De Paul Institute of Science & Technology (MG University) — CGPA: 7.87</div>
                 </div>
 
                 <div className="sheet-section">

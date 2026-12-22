@@ -7,7 +7,7 @@ const statsData = [
     id: 'cgpa',
     label: 'Academic CGPA',
     sublabel: 'BCA Coursework • MG University',
-    target: 8.36,
+    target: 7.87,
     decimals: 2,
     suffix: '',
     prefix: '',

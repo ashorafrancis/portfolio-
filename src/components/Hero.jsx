@@ -109,7 +109,7 @@ export default function Hero() {
 
               {/* Secondary Translucent Dark Glass Pill */}
               <a
-                href="/Ashora_Francis_New_Resume.pdf"
+                href="/Ashora_Francis_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-hero-secondary"
@@ -169,7 +169,7 @@ export default function Hero() {
                   <span className="holo-category">ACADEMIC TELEMETRY</span>
                   <span className="holo-live-dot"></span>
                 </div>
-                <div className="holo-metric-val">8.36 <span className="holo-unit">CGPA</span></div>
+                <div className="holo-metric-val">7.87 <span className="holo-unit">CGPA</span></div>
                 <div className="holo-desc">BCA Scholar • De Paul Institute (MG University)</div>
                 <div className="holo-progress-bar">
                   <div className="holo-progress-fill" style={{ width: '83.6%' }}></div>

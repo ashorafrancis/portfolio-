@@ -10,7 +10,7 @@ const educationData = [
     university: 'Mahatma Gandhi University',
     duration: '2024 – 2027 (Expected)',
     scoreLabel: 'CGPA',
-    score: '8.36',
+    score: '7.87',
     featured: true,
     highlights: [
       'Core focus on Software Engineering, Data Structures, OOPs, Database Systems, and Computer Networks',
@@ -62,14 +62,14 @@ const interests = [
 ];
 
 export default function About() {
-  const headerRef  = useScrollReveal();
-  const bioRef     = useScrollReveal({ threshold: 0.08 });
-  const eduRef     = useScrollReveal({ threshold: 0.06 });
+  const headerRef = useScrollReveal();
+  const bioRef = useScrollReveal({ threshold: 0.08 });
+  const eduRef = useScrollReveal({ threshold: 0.06 });
 
   return (
     <section id="about" className="section-padding about-section">
       <div className="container">
-        
+
         {/* Section Header */}
         <div ref={headerRef} className="section-header reveal-up">
           <div className="section-badge">
@@ -86,7 +86,7 @@ export default function About() {
 
         {/* Bio & Interests Grid */}
         <div ref={bioRef} className="about-bio-grid stagger-children">
-          
+
           {/* Professional Summary Card */}
           <div className="about-card about-summary-card">
             <div className="hud-corner hud-corner-tl"></div>
@@ -100,7 +100,7 @@ export default function About() {
             <p className="bio-lead-text">
               Motivated Bachelor of Computer Applications (BCA) student with a strong foundation in programming, software development, database management, data visualization, and computer networks. Hands-on experience in mobile application development, software testing, technical documentation, and full-stack project development gained through an internship and academic projects.
             </p>
-            
+
             <p className="bio-sub-text">
               Skilled in Flutter, Python, and Power BI, with strong analytical, problem-solving, communication, and teamwork abilities, and a genuine interest in continuously learning and applying new technologies.
             </p>
